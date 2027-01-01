@@ -1,0 +1,9 @@
+mon = float(input("enter the monday temperature:"))
+tue = float(input("enter the tuesday temperature:"))
+wed = float(input("enter the wednesday temperature:"))
+thu = float(input("enter the thursday temperature:"))
+fri = float(input("enter the friday temperature:"))
+sat = float(input("enter the satday temperature:"))
+sun = float(input("enter the sunday temperature:"))
+avg = (mon+tue+wed+thu+fri+sat+sun)/7
+print("the average temperature=",avg)
