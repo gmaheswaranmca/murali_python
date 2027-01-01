@@ -1,0 +1,7 @@
+t=(1,20,7,3,4,55,6,7,7,"viji","baiji","mahesh",00,90.88,375937.09,"$")
+print(t)
+t1 = ('murali')
+print(t1)
+t2 = ("10")
+m1 = eval("murali","75","78",51,65,73)
+print()
